@@ -1,0 +1,25 @@
+name = "gerbang-api"
+main = "index.js"
+compatibility_date = "2026-12-01"
+routes = [{ pattern = "api.crab.ai.id", custom_domain = true }]
+
+[vars]
+ASAL = "https://akademi.crab.ai.id,https://shop.crab.ai.id"
+
+[[d1_databases]]
+binding = "DB_AUTH"
+database_name = "auth"
+database_id = "30adf31d-0edf-4f4f-a407-cf67d6a95e8e"
+
+[[d1_databases]]
+binding = "DB_LEARN"
+database_name = "akademi"
+database_id = "446bac76-1e87-4e52-94c9-32f9d238aca7"
+
+[[d1_databases]]
+binding = "DB_SHOP"
+database_name = "shop"
+database_id = "05f3755c-fc55-40d5-8e98-72cc93a222b8"
+
+[observability]
+enabled = true
